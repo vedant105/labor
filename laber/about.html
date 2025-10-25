@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Labour Tracker</title>
+    <script src="js/react.production.min.js"></script>
+    <script src="js/react-dom.production.min.js"></script>
+    <script src="js/babel.min.js"></script>
+    <script src="js/3.4.17.js"></script>
+    <link href="css/lucide.css" rel="stylesheet">
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #2d6a4f;
+            --secondary-color: #52b788;
+            --accent-color: #8b4513;
+            --bg-light: #f1faee;
+            --text-dark: #1b4332;
+        }
+    }
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white px-6 py-2 rounded-lg hover:bg-[var(--secondary-color)] transition-all duration-300;
+        }
+        .nav-link {
+            @apply text-[var(--text-dark)] hover:text-[var(--secondary-color)] transition-colors duration-200 font-medium;
+        }
+    }
+    </style>
+</head>
+<body class="bg-[var(--bg-light)]">
+    <div id="root"></div>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="about-app.js"></script>
+</body>
+</html>
